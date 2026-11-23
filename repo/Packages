@@ -1,5 +1,5 @@
 Package: lanternwatch
-Version: 0.19.4
+Version: 0.19.5
 Architecture: all
 Maintainer: LanternWatch <lanternwatchapp@gmail.com>
 Description: Family parental control dashboard for GL.iNet routers
@@ -9,7 +9,7 @@ Description: Family parental control dashboard for GL.iNet routers
 Depends: python3
 Section: extras
 Priority: optional
-Filename: lanternwatch_0.19.4_all.ipk
-Size: 259889
-MD5Sum: b48f13f6c784e8a0421c2ce54c68455d
-SHA256Sum: 2877d6a3695e3afca57eeed5443e89490fc048f9ff6801e9738f2b13011bdbab
+Filename: lanternwatch_0.19.5_all.ipk
+Size: 269968
+MD5Sum: 13bb7484c61b93068551aa755d8d5f60
+SHA256Sum: c5e3da9392fd490c813a6afdb151a9ba190e7c1b1c89c5f8861a179218d6d5b6
